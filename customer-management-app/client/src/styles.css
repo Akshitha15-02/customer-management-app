@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f7f7fb; }
+.container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+nav a { margin-right: 12px; text-decoration: none; color: #333; padding: 6px 10px; border-radius: 8px; }
+nav a.active { background: #333; color: white; }
+.card { background: white; border-radius: 14px; padding: 16px; box-shadow: 0 6px 24px rgba(0,0,0,0.06); margin: 12px 0; }
+.row { display: grid; grid-template-columns: repeat(12, 1fr); gap: 10px; }
+.input, select { padding: 10px; border: 1px solid #ddd; border-radius: 8px; width: 100%; }
+.button { padding: 10px 14px; border: none; border-radius: 10px; background: #2563eb; color: white; cursor: pointer; }
+.button.secondary { background: #6b7280; }
+.button.danger { background: #dc2626; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 10px; border-bottom: 1px solid #eee; text-align: left; }
+.badge { padding: 2px 8px; border-radius: 999px; background: #eef2ff; color: #3730a3; font-size: 12px; }
+.actions { display: flex; gap: 8px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
+@media(max-width: 768px) {
+  .grid-3 { grid-template-columns: 1fr; }
+  .grid-2 { grid-template-columns: 1fr; }
+}
+.toast { position: fixed; right: 16px; bottom: 16px; background: #111827; color: white; padding: 12px 16px; border-radius: 10px; }
